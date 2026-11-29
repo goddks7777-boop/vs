@@ -1,19 +1,21 @@
 {
-  "time": "2026-11-29T06:08:10+09:00",
-  "signalTime": "2026-11-29T02:00:00+09:00",
+  "time": "2026-11-29T09:06:47+09:00",
+  "signalTime": "2026-11-29T08:00:00+09:00",
   "mode": "PAPER_ONLY",
   "actualOrders": 0,
   "coin": {
-    "value": 999003,
-    "returnPct": -90.01,
-    "positions": [],
-    "trades": 1496,
+    "value": 997007,
+    "returnPct": -90.03,
+    "positions": [
+      "PONS"
+    ],
+    "trades": 1497,
     "actions": [
       {
-        "type": "SELL",
-        "symbol": "SLX",
-        "name": "솔스티스",
-        "comment": "완성 1시간봉 조합점수 3점 이하"
+        "type": "BUY",
+        "symbol": "PONS",
+        "name": "폰즈",
+        "comment": "완성 1시간봉 6/7점·RSI 62.5·거래량 1.66배"
       }
     ]
   },
@@ -27,5 +29,5 @@
     "analyzed": 2762
   },
   "stockUpdatedAt": "2026-11-29T06:08:10+09:00",
-  "coinUpdatedAt": "2026-11-29T03:46:10+09:00"
+  "coinUpdatedAt": "2026-11-29T09:06:47+09:00"
 }
