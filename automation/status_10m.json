@@ -1,21 +1,27 @@
 {
-  "time": "2026-11-29T10:59:26+09:00",
-  "signalTime": "2026-11-29T08:00:00+09:00",
+  "time": "2026-11-29T16:19:03+09:00",
+  "signalTime": "2026-11-29T15:00:00+09:00",
   "mode": "PAPER_ONLY",
   "actualOrders": 0,
   "coin": {
-    "value": 997007,
-    "returnPct": -90.03,
+    "value": 927326,
+    "returnPct": -90.727,
     "positions": [
-      "PONS"
+      "CFG"
     ],
-    "trades": 1497,
+    "trades": 1499,
     "actions": [
       {
-        "type": "BUY",
+        "type": "SELL",
         "symbol": "PONS",
         "name": "폰즈",
-        "comment": "완성 1시간봉 6/7점·RSI 62.5·거래량 1.66배"
+        "comment": "ATR 가상손절 -5.32%"
+      },
+      {
+        "type": "BUY",
+        "symbol": "CFG",
+        "name": "센트리퓨즈",
+        "comment": "완성 1시간봉 7/7점·RSI 58.6·거래량 1.35배"
       }
     ]
   },
@@ -29,5 +35,5 @@
     "analyzed": 2762
   },
   "stockUpdatedAt": "2026-11-29T10:59:26+09:00",
-  "coinUpdatedAt": "2026-11-29T09:06:47+09:00"
+  "coinUpdatedAt": "2026-11-29T16:19:03+09:00"
 }
