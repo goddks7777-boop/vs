@@ -1,27 +1,21 @@
 {
-  "time": "2026-12-01T07:35:44+09:00",
-  "signalTime": "2026-11-30T22:00:00+09:00",
+  "time": "2026-12-01T14:04:47+09:00",
+  "signalTime": "2026-12-01T13:00:00+09:00",
   "mode": "PAPER_ONLY",
   "actualOrders": 0,
   "coin": {
-    "value": 773478,
-    "returnPct": -92.265,
+    "value": 789060,
+    "returnPct": -92.109,
     "positions": [
       "EUL"
     ],
     "trades": 1505,
     "actions": [
       {
-        "type": "SELL",
-        "symbol": "ELSA",
-        "name": "헤이엘사",
-        "comment": "완성 1시간봉 조합점수 3점 이하"
-      },
-      {
-        "type": "BUY",
-        "symbol": "EUL",
-        "name": "오일러",
-        "comment": "완성 1시간봉 7/7점·RSI 65.7·거래량 1.77배"
+        "type": "WATCH",
+        "symbol": "MARKET",
+        "name": "전체시장",
+        "comment": "10분 점검 결과 새 매수·매도 조건 없음"
       }
     ]
   },
@@ -35,5 +29,5 @@
     "analyzed": 2762
   },
   "stockUpdatedAt": "2026-12-01T07:35:44+09:00",
-  "coinUpdatedAt": "2026-11-30T23:37:06+09:00"
+  "coinUpdatedAt": "2026-12-01T14:04:47+09:00"
 }
