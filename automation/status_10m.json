@@ -1,19 +1,21 @@
 {
-  "time": "2026-12-05T01:09:22+09:00",
-  "signalTime": "2026-12-04T18:00:00+09:00",
+  "time": "2026-12-05T04:04:21+09:00",
+  "signalTime": "2026-12-05T03:00:00+09:00",
   "mode": "PAPER_ONLY",
   "actualOrders": 0,
   "coin": {
-    "value": 700960,
-    "returnPct": -92.99,
-    "positions": [],
-    "trades": 1510,
+    "value": 699559,
+    "returnPct": -93.004,
+    "positions": [
+      "O"
+    ],
+    "trades": 1511,
     "actions": [
       {
-        "type": "SELL",
-        "symbol": "MORPHO",
-        "name": "모포",
-        "comment": "완성 1시간봉 조합점수 3점 이하"
+        "type": "BUY",
+        "symbol": "O",
+        "name": "오원익스체인지",
+        "comment": "완성 1시간봉 7/7점·RSI 65.9·거래량 1.22배"
       }
     ]
   },
@@ -27,5 +29,5 @@
     "analyzed": 2762
   },
   "stockUpdatedAt": "2026-12-05T01:09:22+09:00",
-  "coinUpdatedAt": "2026-12-04T19:11:57+09:00"
+  "coinUpdatedAt": "2026-12-05T04:04:21+09:00"
 }
