@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T20:03:54+09:00",
+  "updatedAt": "2026-12-09T20:44:33+09:00",
   "mode": "RESEARCH_ONLY",
   "actualOrders": 0,
   "method": {
@@ -27,98 +27,98 @@
       "challengers": [],
       "results": [
         {
-          "strategy": "MA120 반등형",
-          "training": {
-            "trades": 27,
-            "winRate": 29.63,
-            "expectancyPct": 0.761,
-            "profitFactor": 1.329,
-            "medianPct": -0.585
-          },
-          "validation": {
-            "trades": 12,
-            "winRate": 41.67,
-            "expectancyPct": 10.166,
-            "profitFactor": 4.811,
-            "medianPct": -1.109
-          },
-          "score": 4.692,
-          "approved": false
-        },
-        {
           "strategy": "추세 돌파형",
           "training": {
-            "trades": 64,
-            "winRate": 51.56,
-            "expectancyPct": -0.461,
-            "profitFactor": 0.835,
-            "medianPct": 0.103
+            "trades": 56,
+            "winRate": 42.86,
+            "expectancyPct": -1.044,
+            "profitFactor": 0.689,
+            "medianPct": -0.526
           },
           "validation": {
-            "trades": 24,
-            "winRate": 41.67,
-            "expectancyPct": 6.265,
-            "profitFactor": 2.282,
-            "medianPct": -0.777
+            "trades": 20,
+            "winRate": 50.0,
+            "expectancyPct": 6.542,
+            "profitFactor": 2.644,
+            "medianPct": -0.236
           },
-          "score": 2.727,
+          "score": 2.977,
           "approved": false
         },
         {
           "strategy": "매집 압축형",
           "training": {
-            "trades": 110,
-            "winRate": 35.45,
-            "expectancyPct": -0.99,
-            "profitFactor": 0.323,
-            "medianPct": -0.677
+            "trades": 113,
+            "winRate": 30.09,
+            "expectancyPct": -1.133,
+            "profitFactor": 0.234,
+            "medianPct": -0.715
           },
           "validation": {
-            "trades": 54,
-            "winRate": 20.37,
-            "expectancyPct": 1.811,
-            "profitFactor": 1.775,
-            "medianPct": -1.026
+            "trades": 52,
+            "winRate": 23.08,
+            "expectancyPct": 2.559,
+            "profitFactor": 2.328,
+            "medianPct": -0.91
           },
-          "score": 0.995,
+          "score": 1.41,
           "approved": false
         },
         {
           "strategy": "매집 개선형",
           "training": {
-            "trades": 285,
-            "winRate": 38.25,
-            "expectancyPct": -1.025,
-            "profitFactor": 0.46,
-            "medianPct": -0.647
+            "trades": 284,
+            "winRate": 35.92,
+            "expectancyPct": -0.877,
+            "profitFactor": 0.531,
+            "medianPct": -0.75
           },
           "validation": {
             "trades": 119,
-            "winRate": 21.01,
-            "expectancyPct": 0.344,
-            "profitFactor": 1.157,
-            "medianPct": -1.404
+            "winRate": 26.05,
+            "expectancyPct": 0.354,
+            "profitFactor": 1.151,
+            "medianPct": -1.619
           },
-          "score": 0.29,
+          "score": 0.276,
           "approved": false
         },
         {
           "strategy": "매집 기본형",
           "training": {
-            "trades": 83,
-            "winRate": 30.12,
-            "expectancyPct": -1.912,
-            "profitFactor": 0.284,
-            "medianPct": -1.874
+            "trades": 80,
+            "winRate": 25.0,
+            "expectancyPct": -1.932,
+            "profitFactor": 0.266,
+            "medianPct": -1.849
           },
           "validation": {
-            "trades": 39,
-            "winRate": 17.95,
-            "expectancyPct": -0.19,
-            "profitFactor": 0.934,
-            "medianPct": -2.247
+            "trades": 37,
+            "winRate": 16.22,
+            "expectancyPct": -0.57,
+            "profitFactor": 0.829,
+            "medianPct": -2.007
           },
-          "score": -0.04,
+          "score": -0.177,
+          "approved": false
+        },
+        {
+          "strategy": "MA120 반등형",
+          "training": {
+            "trades": 25,
+            "winRate": 36.0,
+            "expectancyPct": 1.814,
+            "profitFactor": 2.037,
+            "medianPct": -0.585
+          },
+          "validation": {
+            "trades": 10,
+            "winRate": 20.0,
+            "expectancyPct": -3.58,
+            "profitFactor": 0.438,
+            "medianPct": -2.538
+          },
+          "score": -1.377,
           "approved": false
         }
       ]
@@ -126,102 +126,102 @@
     "swing": {
       "label": "스윙",
       "holding4hBars": 30,
-      "champion": "추세 돌파형",
+      "champion": null,
       "challengers": [],
       "results": [
         {
-          "strategy": "추세 돌파형",
-          "training": {
-            "trades": 49,
-            "winRate": 48.98,
-            "expectancyPct": 0.967,
-            "profitFactor": 1.316,
-            "medianPct": -0.008
-          },
-          "validation": {
-            "trades": 15,
-            "winRate": 33.33,
-            "expectancyPct": 6.313,
-            "profitFactor": 1.549,
-            "medianPct": -1.722
-          },
-          "score": 2.458,
-          "approved": true
-        },
-        {
           "strategy": "MA120 반등형",
           "training": {
-            "trades": 27,
+            "trades": 24,
             "winRate": 33.33,
-            "expectancyPct": 4.605,
-            "profitFactor": 1.823,
-            "medianPct": -1.354
+            "expectancyPct": -0.404,
+            "profitFactor": 0.887,
+            "medianPct": -1.077
           },
           "validation": {
-            "trades": 8,
-            "winRate": 50.0,
-            "expectancyPct": 7.467,
-            "profitFactor": 1.671,
-            "medianPct": 5.861
+            "trades": 6,
+            "winRate": 66.67,
+            "expectancyPct": 45.032,
+            "profitFactor": 5.634,
+            "medianPct": 32.354
           },
-          "score": 3.081,
+          "score": 17.236,
+          "approved": false
+        },
+        {
+          "strategy": "추세 돌파형",
+          "training": {
+            "trades": 43,
+            "winRate": 46.51,
+            "expectancyPct": 0.154,
+            "profitFactor": 1.045,
+            "medianPct": -0.536
+          },
+          "validation": {
+            "trades": 14,
+            "winRate": 35.71,
+            "expectancyPct": 9.501,
+            "profitFactor": 2.02,
+            "medianPct": -1.504
+          },
+          "score": 3.716,
           "approved": false
         },
         {
           "strategy": "매집 압축형",
           "training": {
-            "trades": 67,
-            "winRate": 22.39,
-            "expectancyPct": -3.275,
-            "profitFactor": 0.208,
-            "medianPct": -3.009
+            "trades": 69,
+            "winRate": 20.29,
+            "expectancyPct": -3.516,
+            "profitFactor": 0.131,
+            "medianPct": -2.567
           },
           "validation": {
-            "trades": 33,
-            "winRate": 18.18,
-            "expectancyPct": 3.273,
-            "profitFactor": 1.495,
-            "medianPct": -4.127
+            "trades": 30,
+            "winRate": 23.33,
+            "expectancyPct": 5.587,
+            "profitFactor": 1.951,
+            "medianPct": -2.954
           },
-          "score": 1.125,
+          "score": 2.171,
           "approved": false
         },
         {
           "strategy": "매집 기본형",
           "training": {
-            "trades": 75,
-            "winRate": 22.67,
-            "expectancyPct": -3.185,
-            "profitFactor": 0.339,
-            "medianPct": -4.275
+            "trades": 73,
+            "winRate": 20.55,
+            "expectancyPct": -3.224,
+            "profitFactor": 0.322,
+            "medianPct": -3.974
           },
           "validation": {
             "trades": 30,
             "winRate": 13.33,
-            "expectancyPct": -1.147,
-            "profitFactor": 0.815,
-            "medianPct": -4.475
+            "expectancyPct": -1.641,
+            "profitFactor": 0.773,
+            "medianPct": -4.288
           },
-          "score": -0.632,
+          "score": -0.797,
           "approved": false
         },
         {
           "strategy": "매집 개선형",
           "training": {
-            "trades": 174,
-            "winRate": 21.26,
-            "expectancyPct": -3.406,
-            "profitFactor": 0.284,
-            "medianPct": -3.863
+            "trades": 168,
+            "winRate": 21.43,
+            "expectancyPct": -3.349,
+            "profitFactor": 0.253,
+            "medianPct": -3.37
           },
           "validation": {
-            "trades": 75,
-            "winRate": 14.67,
-            "expectancyPct": -4.837,
-            "profitFactor": 0.49,
-            "medianPct": -7.084
+            "trades": 74,
+            "winRate": 14.86,
+            "expectancyPct": -4.906,
+            "profitFactor": 0.488,
+            "medianPct": -7.974
           },
-          "score": -2.264,
+          "score": -2.378,
           "approved": false
         }
       ]
@@ -233,98 +233,98 @@
       "challengers": [],
       "results": [
         {
-          "strategy": "추세 돌파형",
-          "training": {
-            "trades": 38,
-            "winRate": 44.74,
-            "expectancyPct": 0.83,
-            "profitFactor": 1.166,
-            "medianPct": -1.149
-          },
-          "validation": {
-            "trades": 6,
-            "winRate": 50.0,
-            "expectancyPct": 44.554,
-            "profitFactor": 4.39,
-            "medianPct": 21.314
-          },
-          "score": 16.741,
-          "approved": false
-        },
-        {
           "strategy": "MA120 반등형",
           "training": {
-            "trades": 21,
-            "winRate": 23.81,
-            "expectancyPct": 1.258,
-            "profitFactor": 1.137,
+            "trades": 19,
+            "winRate": 15.79,
+            "expectancyPct": -2.756,
+            "profitFactor": 0.634,
             "medianPct": -5.217
           },
           "validation": {
-            "trades": 2,
-            "winRate": 50.0,
-            "expectancyPct": 21.905,
-            "profitFactor": 6.906,
-            "medianPct": 21.905
+            "trades": 3,
+            "winRate": 100.0,
+            "expectancyPct": 60.598,
+            "profitFactor": null,
+            "medianPct": 51.229
           },
-          "score": 9.443,
+          "score": 21.309,
+          "approved": false
+        },
+        {
+          "strategy": "추세 돌파형",
+          "training": {
+            "trades": 37,
+            "winRate": 37.84,
+            "expectancyPct": -1.702,
+            "profitFactor": 0.727,
+            "medianPct": -1.52
+          },
+          "validation": {
+            "trades": 7,
+            "winRate": 42.86,
+            "expectancyPct": 24.827,
+            "profitFactor": 2.438,
+            "medianPct": -1.075
+          },
+          "score": 9.234,
           "approved": false
         },
         {
           "strategy": "매집 기본형",
           "training": {
-            "trades": 51,
-            "winRate": 27.45,
-            "expectancyPct": -6.78,
-            "profitFactor": 0.297,
-            "medianPct": -7.607
+            "trades": 50,
+            "winRate": 20.0,
+            "expectancyPct": -6.84,
+            "profitFactor": 0.281,
+            "medianPct": -5.829
           },
           "validation": {
-            "trades": 10,
-            "winRate": 20.0,
-            "expectancyPct": 25.33,
-            "profitFactor": 3.094,
-            "medianPct": -4.328
+            "trades": 11,
+            "winRate": 9.09,
+            "expectancyPct": 15.719,
+            "profitFactor": 1.906,
+            "medianPct": -10.303
           },
-          "score": 9.226,
+          "score": 4.957,
           "approved": false
         },
         {
           "strategy": "매집 개선형",
           "training": {
-            "trades": 96,
-            "winRate": 21.88,
-            "expectancyPct": -8.336,
-            "profitFactor": 0.215,
+            "trades": 90,
+            "winRate": 17.78,
+            "expectancyPct": -9.197,
+            "profitFactor": 0.146,
             "medianPct": -8.887
           },
           "validation": {
-            "trades": 30,
-            "winRate": 20.0,
-            "expectancyPct": 0.524,
-            "profitFactor": 1.037,
-            "medianPct": -13.605
+            "trades": 29,
+            "winRate": 13.79,
+            "expectancyPct": -3.059,
+            "profitFactor": 0.794,
+            "medianPct": -13.577
           },
-          "score": -0.898,
+          "score": -2.216,
           "approved": false
         },
         {
           "strategy": "매집 압축형",
           "training": {
-            "trades": 49,
-            "winRate": 18.37,
-            "expectancyPct": -8.276,
-            "profitFactor": 0.123,
-            "medianPct": -9.596
+            "trades": 48,
+            "winRate": 10.42,
+            "expectancyPct": -9.776,
+            "profitFactor": 0.058,
+            "medianPct": -10.154
           },
           "validation": {
-            "trades": 22,
-            "winRate": 22.73,
-            "expectancyPct": -5.022,
-            "profitFactor": 0.652,
-            "medianPct": -9.795
+            "trades": 17,
+            "winRate": 17.65,
+            "expectancyPct": -5.525,
+            "profitFactor": 0.667,
+            "medianPct": -9.769
           },
-          "score": -2.551,
+          "score": -2.726,
           "approved": false
         }
       ]
@@ -333,20 +333,20 @@
   "bestAccumulation": {
     "strategy": "매집 압축형",
     "training": {
-      "trades": 67,
-      "winRate": 22.39,
-      "expectancyPct": -3.275,
-      "profitFactor": 0.208,
-      "medianPct": -3.009
+      "trades": 69,
+      "winRate": 20.29,
+      "expectancyPct": -3.516,
+      "profitFactor": 0.131,
+      "medianPct": -2.567
     },
     "validation": {
-      "trades": 33,
-      "winRate": 18.18,
-      "expectancyPct": 3.273,
-      "profitFactor": 1.495,
-      "medianPct": -4.127
+      "trades": 30,
+      "winRate": 23.33,
+      "expectancyPct": 5.587,
+      "profitFactor": 1.951,
+      "medianPct": -2.954
     },
-    "score": 1.125,
+    "score": 2.171,
     "approved": false
   },
   "errors": [
@@ -381,12 +381,12 @@
       "medianPct": 4.955
     },
     {
-      "symbol": "ZKP",
-      "trades": 3,
-      "winRate": 66.67,
-      "expectancyPct": -0.168,
-      "profitFactor": 0.804,
-      "medianPct": 0.148
+      "symbol": "RLUSD",
+      "trades": 8,
+      "winRate": 37.5,
+      "expectancyPct": -0.575,
+      "profitFactor": 0.171,
+      "medianPct": -0.531
     },
     {
       "symbol": "CKB",
@@ -395,14 +395,6 @@
       "expectancyPct": -0.587,
       "profitFactor": 0.843,
       "medianPct": 1.851
-    },
-    {
-      "symbol": "RLUSD",
-      "trades": 8,
-      "winRate": 37.5,
-      "expectancyPct": -0.655,
-      "profitFactor": 0.153,
-      "medianPct": -0.531
     },
     {
       "symbol": "USDT",
@@ -429,11 +421,27 @@
       "medianPct": -4.518
     },
     {
+      "symbol": "AHT",
+      "trades": 7,
+      "winRate": 42.86,
+      "expectancyPct": -3.904,
+      "profitFactor": 0.159,
+      "medianPct": -4.711
+    },
+    {
+      "symbol": "SLX",
+      "trades": 3,
+      "winRate": 33.33,
+      "expectancyPct": -4.334,
+      "profitFactor": 0.297,
+      "medianPct": -2.197
+    },
+    {
       "symbol": "BTC",
       "trades": 6,
-      "winRate": 33.33,
-      "expectancyPct": -3.862,
-      "profitFactor": 0.175,
+      "winRate": 16.67,
+      "expectancyPct": -4.607,
+      "profitFactor": 0.034,
       "medianPct": -2.132
     },
     {
