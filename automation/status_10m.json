@@ -1,21 +1,27 @@
 {
-  "time": "2026-12-23T07:26:02+09:00",
-  "signalTime": "2026-12-23T03:00:00+09:00",
+  "time": "2026-12-23T08:48:46+09:00",
+  "signalTime": "2026-12-23T07:00:00+09:00",
   "mode": "PAPER_ONLY",
   "actualOrders": 0,
   "coin": {
-    "value": 808992,
-    "returnPct": -91.91,
+    "value": 828272,
+    "returnPct": -91.717,
     "positions": [
-      "LA"
+      "SAHARA"
     ],
-    "trades": 1557,
+    "trades": 1559,
     "actions": [
       {
-        "type": "WATCH",
-        "symbol": "MARKET",
-        "name": "전체시장",
-        "comment": "10분 점검 결과 새 매수·매도 조건 없음"
+        "type": "SELL",
+        "symbol": "LA",
+        "name": "라그랑주",
+        "comment": "가상 목표수익 +6%"
+      },
+      {
+        "type": "BUY",
+        "symbol": "SAHARA",
+        "name": "사하라에이아이",
+        "comment": "완성 1시간봉 7/7점·RSI 63.7·거래량 3.46배"
       }
     ]
   },
@@ -29,5 +35,5 @@
     "analyzed": 2762
   },
   "stockUpdatedAt": "2026-12-23T07:26:02+09:00",
-  "coinUpdatedAt": "2026-12-23T04:05:02+09:00"
+  "coinUpdatedAt": "2026-12-23T08:48:46+09:00"
 }
