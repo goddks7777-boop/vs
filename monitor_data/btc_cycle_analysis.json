@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026-12-26T15:18:28+09:00",
+  "updatedAt": "2026-12-27T15:06:00+09:00",
   "source": "Upbit KRW-BTC completed daily candles",
   "firstDate": "2017-09-25",
-  "lastDate": "2026-12-25",
-  "days": 3379,
+  "lastDate": "2026-12-26",
+  "days": 3380,
   "forwardDays": 30,
   "regimeRule": "당시 종가와 200일선 위치 + 200일선 20일 기울기",
   "current": {
-    "date": "2026-12-25",
-    "price": 67253000.0,
+    "date": "2026-12-26",
+    "price": 66575000.0,
     "regime": "하락",
-    "rsi": 58.88113292823784,
-    "ma200GapPct": -29.67404773889144,
-    "ma200SlopePct": -4.2270173380093645,
-    "drawdownPct": -62.21975046485891,
-    "cyclePosition": 6.654642911321995
+    "rsi": 55.487498744853895,
+    "ma200GapPct": -30.288334047203826,
+    "ma200SlopePct": -4.110109717022425,
+    "drawdownPct": -62.600625804023345,
+    "cyclePosition": 6.0832336035868995
   },
   "marketNow": {
-    "snapshotTime": "2026-12-26T10:00:06+09:00",
+    "snapshotTime": "2026-12-27T10:50:40+09:00",
     "source": "Upbit KRW market 24h snapshot",
     "sizeMetric": "24시간 누적 거래대금",
     "colorMetric": "24시간 등락률",
@@ -25,292 +25,292 @@
       {
         "symbol": "BTC",
         "name": "비트코인",
-        "price": 67389000.0,
-        "change24": 0.202,
-        "value24": 145696404591.90793
+        "price": 66559000.0,
+        "change24": -0.024,
+        "value24": 72827495412.6047
+      },
+      {
+        "symbol": "MOVE",
+        "name": "무브먼트",
+        "price": 5.81,
+        "change24": -10.89,
+        "value24": 59518314023.281586
+      },
+      {
+        "symbol": "ME",
+        "name": "매직에덴",
+        "price": 41.6,
+        "change24": -6.095,
+        "value24": 39521619767.84402
       },
       {
         "symbol": "XRP",
         "name": "엑스알피(리플)",
-        "price": 1104.0,
-        "change24": 0,
-        "value24": 85358231534.12999
-      },
-      {
-        "symbol": "ETH",
-        "name": "이더리움",
-        "price": 2145000.0,
-        "change24": 0.093,
-        "value24": 72164419605.0926
-      },
-      {
-        "symbol": "UP2",
-        "name": "슈퍼폼",
-        "price": 73.1,
-        "change24": 5.18,
-        "value24": 68095882581.56729
-      },
-      {
-        "symbol": "META2",
-        "name": "메타다오",
-        "price": 3753.0,
-        "change24": -0.372,
-        "value24": 55234226245.59227
-      },
-      {
-        "symbol": "AHT",
-        "name": "아하토큰",
-        "price": 0.795,
-        "change24": 2.054,
-        "value24": 49370315800.44992
+        "price": 1084.0,
+        "change24": -0.184,
+        "value24": 38824871915.7283
       },
       {
         "symbol": "USDT",
         "name": "테더",
         "price": 1350.0,
-        "change24": 0.074,
-        "value24": 45530886493.7046
+        "change24": 0,
+        "value24": 37290577845.34543
+      },
+      {
+        "symbol": "ID",
+        "name": "스페이스아이디",
+        "price": 29.8,
+        "change24": 12.03,
+        "value24": 36613476285.01264
+      },
+      {
+        "symbol": "ETH",
+        "name": "이더리움",
+        "price": 2134000.0,
+        "change24": 0.094,
+        "value24": 35219894837.25698
+      },
+      {
+        "symbol": "SAHARA",
+        "name": "사하라에이아이",
+        "price": 5.73,
+        "change24": 5.138,
+        "value24": 23538026195.69189
+      },
+      {
+        "symbol": "BIGTIME",
+        "name": "빅타임",
+        "price": 6.91,
+        "change24": 25.408,
+        "value24": 22809658603.068512
+      },
+      {
+        "symbol": "ORCA",
+        "name": "오르카",
+        "price": 1398.0,
+        "change24": -3.984,
+        "value24": 21095753701.86864
+      },
+      {
+        "symbol": "CFG",
+        "name": "센트리퓨즈",
+        "price": 84.7,
+        "change24": 8.451,
+        "value24": 17970245230.64155
       },
       {
         "symbol": "O",
         "name": "오원익스체인지",
-        "price": 261.0,
-        "change24": -2.247,
-        "value24": 36120702819.75758
+        "price": 254.0,
+        "change24": -1.167,
+        "value24": 16625196957.259968
+      },
+      {
+        "symbol": "T",
+        "name": "쓰레스홀드",
+        "price": 4.7,
+        "change24": -2.692,
+        "value24": 16089766512.201994
+      },
+      {
+        "symbol": "PIEVERSE",
+        "name": "파이버스",
+        "price": 5890.0,
+        "change24": -0.085,
+        "value24": 14848541951.377785
+      },
+      {
+        "symbol": "ZKC",
+        "name": "바운드리스",
+        "price": 24.9,
+        "change24": -2.734,
+        "value24": 13515603051.69673
+      },
+      {
+        "symbol": "META2",
+        "name": "메타다오",
+        "price": 3175.0,
+        "change24": -5.506,
+        "value24": 12632737362.147795
+      },
+      {
+        "symbol": "SOL",
+        "name": "솔라나",
+        "price": 80900.0,
+        "change24": 0,
+        "value24": 11891517600.713263
+      },
+      {
+        "symbol": "2Z",
+        "name": "더블제로",
+        "price": 17.1,
+        "change24": -5.525,
+        "value24": 11432010491.530598
+      },
+      {
+        "symbol": "MOCA",
+        "name": "모카네트워크",
+        "price": 6.34,
+        "change24": -4.23,
+        "value24": 11224482832.186197
+      },
+      {
+        "symbol": "VANA",
+        "name": "바나",
+        "price": 847.0,
+        "change24": -0.936,
+        "value24": 9835123519.57559
+      },
+      {
+        "symbol": "UP2",
+        "name": "슈퍼폼",
+        "price": 54.6,
+        "change24": -9.453,
+        "value24": 9803847708.373007
+      },
+      {
+        "symbol": "AHT",
+        "name": "아하토큰",
+        "price": 0.7,
+        "change24": -7.773,
+        "value24": 9774092471.06667
+      },
+      {
+        "symbol": "AI",
+        "name": "젠신",
+        "price": 16.0,
+        "change24": -1.84,
+        "value24": 9228907086.747318
+      },
+      {
+        "symbol": "DIA",
+        "name": "디아",
+        "price": 222.0,
+        "change24": 11.0,
+        "value24": 8869105356.06351
+      },
+      {
+        "symbol": "HUNT",
+        "name": "헌트",
+        "price": 90.7,
+        "change24": 0.554,
+        "value24": 8487265425.602035
+      },
+      {
+        "symbol": "WET",
+        "name": "휴미디파이",
+        "price": 49.2,
+        "change24": -6.464,
+        "value24": 7712117695.121513
+      },
+      {
+        "symbol": "DOS",
+        "name": "댑오에스",
+        "price": 77.8,
+        "change24": 3.872,
+        "value24": 7334190137.5497465
       },
       {
         "symbol": "POD",
         "name": "돌핀",
-        "price": 490.0,
-        "change24": 3.376,
-        "value24": 35286939017.9717
+        "price": 433.0,
+        "change24": -6.277,
+        "value24": 7284887089.420453
+      },
+      {
+        "symbol": "COW",
+        "name": "카우프로토콜",
+        "price": 148.0,
+        "change24": -1.987,
+        "value24": 6621049996.847441
+      },
+      {
+        "symbol": "ONDO",
+        "name": "온도파이낸스",
+        "price": 208.0,
+        "change24": 0,
+        "value24": 6439392317.689026
+      },
+      {
+        "symbol": "HOME",
+        "name": "디파이앱",
+        "price": 10.1,
+        "change24": -2.885,
+        "value24": 6243084338.5254545
+      },
+      {
+        "symbol": "XLM",
+        "name": "스텔라루멘",
+        "price": 157.0,
+        "change24": 0,
+        "value24": 6025689027.675619
       },
       {
         "symbol": "XCN",
         "name": "오닉스코인",
-        "price": 6.07,
-        "change24": 6.305,
-        "value24": 33123382306.19347
+        "price": 4.82,
+        "change24": -10.242,
+        "value24": 5841095328.103417
+      },
+      {
+        "symbol": "CHIP",
+        "name": "유에스디에이아이",
+        "price": 26.6,
+        "change24": -2.206,
+        "value24": 5828314445.019089
       },
       {
         "symbol": "CAP",
         "name": "캡",
         "price": 145.0,
-        "change24": 3.571,
-        "value24": 22978599908.885406
-      },
-      {
-        "symbol": "SOL",
-        "name": "솔라나",
-        "price": 82750.0,
         "change24": 0,
-        "value24": 21367880567.029385
-      },
-      {
-        "symbol": "SUPER",
-        "name": "슈퍼버스",
-        "price": 137.0,
-        "change24": -2.143,
-        "value24": 16255174550.174227
-      },
-      {
-        "symbol": "TRAC",
-        "name": "오리진트레일",
-        "price": 308.0,
-        "change24": -2.532,
-        "value24": 14391185574.898586
-      },
-      {
-        "symbol": "POWR",
-        "name": "파워렛저",
-        "price": 60.0,
-        "change24": -3.226,
-        "value24": 14043468014.803299
-      },
-      {
-        "symbol": "BAT",
-        "name": "베이직어텐션토큰",
-        "price": 97.5,
-        "change24": 2.632,
-        "value24": 13072946165.33335
-      },
-      {
-        "symbol": "RLUSD",
-        "name": "리플유에스디",
-        "price": 1349.0,
-        "change24": 0,
-        "value24": 12940111741.110043
-      },
-      {
-        "symbol": "WET",
-        "name": "휴미디파이",
-        "price": 62.1,
-        "change24": 24.2,
-        "value24": 12847796168.327751
-      },
-      {
-        "symbol": "BMT",
-        "name": "버블맵스",
-        "price": 22.0,
-        "change24": -2.222,
-        "value24": 11597501127.47606
-      },
-      {
-        "symbol": "DOGE",
-        "name": "도지코인",
-        "price": 67.8,
-        "change24": 0.148,
-        "value24": 9993974897.509918
-      },
-      {
-        "symbol": "HOME",
-        "name": "디파이앱",
-        "price": 12.1,
-        "change24": 0,
-        "value24": 9450368810.900572
-      },
-      {
-        "symbol": "ENA",
-        "name": "에테나",
-        "price": 178.0,
-        "change24": 1.714,
-        "value24": 9293935302.934761
-      },
-      {
-        "symbol": "ONDO",
-        "name": "온도파이낸스",
-        "price": 215.0,
-        "change24": -0.463,
-        "value24": 8984809339.754133
-      },
-      {
-        "symbol": "XLM",
-        "name": "스텔라루멘",
-        "price": 161.0,
-        "change24": 0.625,
-        "value24": 7985501011.085564
-      },
-      {
-        "symbol": "B3",
-        "name": "비쓰리",
-        "price": 0.483,
-        "change24": -3.4,
-        "value24": 7978908547.794023
-      },
-      {
-        "symbol": "AXIS",
-        "name": "액시스로보틱스",
-        "price": 95.2,
-        "change24": -2.857,
-        "value24": 7447283126.426739
+        "value24": 5803076552.670838
       },
       {
         "symbol": "NEAR",
         "name": "니어프로토콜",
-        "price": 3055.0,
-        "change24": 0.493,
-        "value24": 7227553072.715853
+        "price": 3032.0,
+        "change24": -0.165,
+        "value24": 5244894682.633193
       },
       {
         "symbol": "WLD",
         "name": "월드코인",
-        "price": 356.0,
-        "change24": 1.136,
-        "value24": 7145822452.864764
+        "price": 344.0,
+        "change24": -0.29,
+        "value24": 5102506657.37782
       },
       {
-        "symbol": "RITUAL",
-        "name": "리추얼",
-        "price": 39.5,
-        "change24": -3.423,
-        "value24": 6986611884.123549
+        "symbol": "DOGE",
+        "name": "도지코인",
+        "price": 65.7,
+        "change24": -0.605,
+        "value24": 4988987384.750682
       },
       {
-        "symbol": "BIRB",
-        "name": "문버드",
-        "price": 143.0,
-        "change24": 0.704,
-        "value24": 6517354926.428728
+        "symbol": "SUI",
+        "name": "수이",
+        "price": 765.0,
+        "change24": -0.649,
+        "value24": 4765966954.131939
       },
       {
-        "symbol": "DOS",
-        "name": "댑오에스",
-        "price": 77.4,
-        "change24": 0.519,
-        "value24": 6497635946.414843
-      },
-      {
-        "symbol": "CVC",
-        "name": "시빅",
-        "price": 14.5,
-        "change24": 0.694,
-        "value24": 5738939822.538878
-      },
-      {
-        "symbol": "AUCTION",
-        "name": "바운스토큰",
-        "price": 2920.0,
-        "change24": 4.36,
-        "value24": 5309413933.761879
-      },
-      {
-        "symbol": "CTC",
-        "name": "크레딧코인",
-        "price": 89.8,
-        "change24": 1.814,
-        "value24": 5220277282.118469
-      },
-      {
-        "symbol": "WLFI",
-        "name": "월드리버티파이낸셜",
-        "price": 9.09,
-        "change24": -0.11,
-        "value24": 5198352355.771104
-      },
-      {
-        "symbol": "STRK",
-        "name": "스타크넷",
-        "price": 84.7,
-        "change24": 0.594,
-        "value24": 5180466343.955363
-      },
-      {
-        "symbol": "MOVE",
-        "name": "무브먼트",
-        "price": 5.47,
-        "change24": 11.179,
-        "value24": 4903939637.349136
-      },
-      {
-        "symbol": "G",
-        "name": "그래비티",
-        "price": 3.41,
-        "change24": 0,
-        "value24": 4886640960.529675
-      },
-      {
-        "symbol": "JTO",
-        "name": "지토",
-        "price": 235.0,
-        "change24": 0.427,
-        "value24": 4655533092.604149
-      },
-      {
-        "symbol": "PUFFER",
-        "name": "퍼퍼",
-        "price": 21.6,
-        "change24": -0.461,
-        "value24": 4608173524.5925665
+        "symbol": "ERA",
+        "name": "칼데라",
+        "price": 63.7,
+        "change24": -1.546,
+        "value24": 4674800563.729298
       }
     ],
     "breadth": {
       "listed": 308,
-      "up": 167,
-      "down": 85,
-      "flat": 56,
-      "top10SharePct": 56.98254438102086,
-      "btcChangePct": 0.202,
-      "altMedianChangePct": 0.148
+      "up": 56,
+      "down": 218,
+      "flat": 34,
+      "top10SharePct": 45.99953183822823,
+      "btcChangePct": -0.024,
+      "altMedianChangePct": -0.556
     }
   },
   "regimeAnalysis": {
@@ -406,10 +406,10 @@
     },
     "하락": {
       "baseline": {
-        "count": 1031,
-        "avgForward30Pct": 0.8250053546824426,
-        "hitRate": 50.53346265761397,
-        "medianForward30Pct": 0.19886363636363313
+        "count": 1032,
+        "avgForward30Pct": 0.8057620108706374,
+        "hitRate": 50.48449612403101,
+        "medianForward30Pct": 0.18873746676408842
       },
       "indicators": [
         {
@@ -418,8 +418,8 @@
           "hitRate": 52.77777777777778,
           "medianForward30Pct": 3.4259881136916692,
           "indicator": "60일 신고가",
-          "edgePct": 3.6920123137798617,
-          "hitEdgePp": 2.2443151201638116,
+          "edgePct": 3.711255657591667,
+          "hitEdgePp": 2.2932816537467673,
           "meaningful": false
         },
         {
@@ -428,8 +428,8 @@
           "hitRate": 54.0,
           "medianForward30Pct": 8.30292826284137,
           "indicator": "50일선 > 200일선",
-          "edgePct": 0.8279242077371806,
-          "hitEdgePp": 3.466537342386033,
+          "edgePct": 0.8471675515489858,
+          "hitEdgePp": 3.5155038759689887,
           "meaningful": false
         },
         {
@@ -438,18 +438,18 @@
           "hitRate": 48.6784140969163,
           "medianForward30Pct": -0.4375156630230359,
           "indicator": "OBV 20일 상승",
-          "edgePct": 0.5910099444962059,
-          "hitEdgePp": -1.8550485606976679,
+          "edgePct": 0.6102532883080112,
+          "hitEdgePp": -1.8060820271147122,
           "meaningful": false
         },
         {
-          "count": 946,
-          "avgForward30Pct": 1.1722220541967692,
-          "hitRate": 51.05708245243129,
-          "medianForward30Pct": 0.36493813900060346,
+          "count": 947,
+          "avgForward30Pct": 1.150884834013773,
+          "hitRate": 51.00316789862725,
+          "medianForward30Pct": 0.36162750549710854,
           "indicator": "730일 고점 대비 -30%",
-          "edgePct": 0.34721669951432654,
-          "hitEdgePp": 0.5236197948173213,
+          "edgePct": 0.3451228231431356,
+          "hitEdgePp": 0.5186717745962355,
           "meaningful": false
         },
         {
@@ -458,8 +458,8 @@
           "hitRate": 44.98141263940521,
           "medianForward30Pct": -1.5914910380145808,
           "indicator": "RSI 50~65",
-          "edgePct": 0.030992558776943735,
-          "hitEdgePp": -5.55205001820876,
+          "edgePct": 0.05023590258874899,
+          "hitEdgePp": -5.5030834846258045,
           "meaningful": false
         },
         {
@@ -468,18 +468,18 @@
           "hitRate": 0,
           "medianForward30Pct": 0,
           "indicator": "가격 200일선 위",
-          "edgePct": -0.8250053546824426,
-          "hitEdgePp": -50.53346265761397,
+          "edgePct": -0.8057620108706374,
+          "hitEdgePp": -50.48449612403101,
           "meaningful": false
         },
         {
-          "count": 289,
-          "avgForward30Pct": -1.4509023638072465,
-          "hitRate": 49.13494809688581,
-          "medianForward30Pct": -0.1378359751895264,
+          "count": 290,
+          "avgForward30Pct": -1.5115341675841198,
+          "hitRate": 48.96551724137931,
+          "medianForward30Pct": -0.20150938871635327,
           "indicator": "RSI 35 이하",
-          "edgePct": -2.275907718489689,
-          "hitEdgePp": -1.3985145607281595,
+          "edgePct": -2.3172961784547574,
+          "hitEdgePp": -1.5189788826517017,
           "meaningful": false
         },
         {
@@ -488,8 +488,8 @@
           "hitRate": 41.95804195804196,
           "medianForward30Pct": -2.4132091447925497,
           "indicator": "거래량 1.5배",
-          "edgePct": -2.710521993722043,
-          "hitEdgePp": -8.575420699572007,
+          "edgePct": -2.6912786499102377,
+          "hitEdgePp": -8.526454165989051,
           "meaningful": false
         }
       ]
@@ -586,10 +586,10 @@
     },
     "전체": {
       "baseline": {
-        "count": 3149,
-        "avgForward30Pct": 3.7094675943650723,
-        "hitRate": 53.76309939663385,
-        "medianForward30Pct": 1.2256533688397298
+        "count": 3150,
+        "avgForward30Pct": 3.702247406094131,
+        "hitRate": 53.74603174603174,
+        "medianForward30Pct": 1.223044281392427
       },
       "indicators": [
         {
@@ -598,18 +598,18 @@
           "hitRate": 71.15384615384616,
           "medianForward30Pct": 8.027791532614636,
           "indicator": "60일 신고가",
-          "edgePct": 7.7636589007389745,
-          "hitEdgePp": 17.390746757212312,
+          "edgePct": 7.770879089009917,
+          "hitEdgePp": 17.40781440781442,
           "meaningful": true
         },
         {
-          "count": 679,
-          "avgForward30Pct": -1.4811393067738,
-          "hitRate": 45.80265095729013,
-          "medianForward30Pct": -1.0700132100396331,
+          "count": 680,
+          "avgForward30Pct": -1.5069525217036923,
+          "hitRate": 45.73529411764706,
+          "medianForward30Pct": -1.1067707759807144,
           "indicator": "RSI 35 이하",
-          "edgePct": -5.190606901138873,
-          "hitEdgePp": -7.960448439343715,
+          "edgePct": -5.209199927797823,
+          "hitEdgePp": -8.010737628384682,
           "meaningful": true
         },
         {
@@ -618,8 +618,8 @@
           "hitRate": 57.29492798998122,
           "medianForward30Pct": 3.215233338535972,
           "indicator": "OBV 20일 상승",
-          "edgePct": 2.6088647964158036,
-          "hitEdgePp": 3.5318285933473703,
+          "edgePct": 2.616084984686745,
+          "hitEdgePp": 3.5488962439494784,
           "meaningful": false
         },
         {
@@ -628,8 +628,8 @@
           "hitRate": 55.08373205741627,
           "medianForward30Pct": 1.873032693721921,
           "indicator": "가격 200일선 위",
-          "edgePct": 2.130837361842081,
-          "hitEdgePp": 1.3206326607824224,
+          "edgePct": 2.138057550113022,
+          "hitEdgePp": 1.3377003113845305,
           "meaningful": false
         },
         {
@@ -638,8 +638,8 @@
           "hitRate": 52.879581151832454,
           "medianForward30Pct": 1.0004309661036048,
           "indicator": "RSI 50~65",
-          "edgePct": 1.8565094882154507,
-          "hitEdgePp": -0.8835182448013938,
+          "edgePct": 1.863729676486392,
+          "hitEdgePp": -0.8664505941992857,
           "meaningful": false
         },
         {
@@ -648,18 +648,18 @@
           "hitRate": 52.4390243902439,
           "medianForward30Pct": 0.9156020795040631,
           "indicator": "50일선 > 200일선",
-          "edgePct": 0.8036757061933977,
-          "hitEdgePp": -1.324075006389947,
+          "edgePct": 0.810895894464339,
+          "hitEdgePp": -1.3070073557878388,
           "meaningful": false
         },
         {
-          "count": 1876,
-          "avgForward30Pct": 2.8484300288342657,
-          "hitRate": 53.09168443496801,
-          "medianForward30Pct": 1.1814939352229992,
+          "count": 1877,
+          "avgForward30Pct": 2.8367717680522007,
+          "hitRate": 53.063399041022905,
+          "medianForward30Pct": 1.1767200254426013,
           "indicator": "730일 고점 대비 -30%",
-          "edgePct": -0.8610375655308067,
-          "hitEdgePp": -0.6714149616658389,
+          "edgePct": -0.8654756380419304,
+          "hitEdgePp": -0.6826327050088352,
           "meaningful": false
         },
         {
@@ -668,8 +668,8 @@
           "hitRate": 53.00925925925925,
           "medianForward30Pct": 0.9609817769892115,
           "indicator": "거래량 1.5배",
-          "edgePct": -0.9157829158281201,
-          "hitEdgePp": -0.7538401373745955,
+          "edgePct": -0.9085627275571788,
+          "hitEdgePp": -0.7367724867724874,
           "meaningful": false
         }
       ]
@@ -864,10 +864,10 @@
     },
     {
       "start": "2025-03-26",
-      "end": "2026-12-25",
+      "end": "2026-12-26",
       "startPrice": 128556000.0,
-      "endPrice": 67253000.0,
-      "returnPct": -47.68583341112045,
+      "endPrice": 66575000.0,
+      "returnPct": -48.213230032048294,
       "lowPoint": {
         "date": "2026-12-05",
         "price": 59357000.0
@@ -891,10 +891,10 @@
         "changePct": -66.65543140592436
       },
       "baseline": {
-        "count": 610,
-        "avgForward30Pct": -2.0323446886514267,
-        "hitRate": 50.1639344262295,
-        "medianForward30Pct": 0.06658545046951403
+        "count": 611,
+        "avgForward30Pct": -2.0601708437585446,
+        "hitRate": 50.08183306055647,
+        "medianForward30Pct": 0.052655053646200045
       },
       "bestIndicators": [
         {
@@ -903,7 +903,7 @@
           "hitRate": 47.55244755244755,
           "medianForward30Pct": -0.13299857501526402,
           "indicator": "RSI 50~65",
-          "edgePct": 2.1974799529909492
+          "edgePct": 2.225306108098067
         },
         {
           "count": 274,
@@ -911,7 +911,7 @@
           "hitRate": 53.64963503649635,
           "medianForward30Pct": 0.8085222931450309,
           "indicator": "가격 200일선 위",
-          "edgePct": 0.7245212060910833
+          "edgePct": 0.7523473611982012
         },
         {
           "count": 268,
@@ -919,7 +919,7 @@
           "hitRate": 50.74626865671642,
           "medianForward30Pct": 0.0911765588170188,
           "indicator": "OBV 20일 상승",
-          "edgePct": 0.4943384807876785
+          "edgePct": 0.5221646358947964
         }
       ],
       "turningPointMethod": "윈도우 내부에서 과거 가격을 사후 확인해 최대 저점→후속 고점, 최대 고점→후속 저점을 선택"
