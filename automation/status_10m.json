@@ -1,21 +1,27 @@
 {
-  "time": "2026-12-29T12:15:23+09:00",
-  "signalTime": "2026-12-29T05:00:00+09:00",
+  "time": "2026-12-29T12:41:33+09:00",
+  "signalTime": "2026-12-29T11:00:00+09:00",
   "mode": "PAPER_ONLY",
   "actualOrders": 0,
   "coin": {
-    "value": 765516,
-    "returnPct": -92.345,
+    "value": 776511,
+    "returnPct": -92.235,
     "positions": [
-      "HOLO"
+      "POD"
     ],
-    "trades": 1575,
+    "trades": 1577,
     "actions": [
       {
-        "type": "WATCH",
-        "symbol": "MARKET",
-        "name": "전체시장",
-        "comment": "10분 점검 결과 새 매수·매도 조건 없음"
+        "type": "SELL",
+        "symbol": "HOLO",
+        "name": "홀로월드에이아이",
+        "comment": "완성 1시간봉 조합점수 3점 이하"
+      },
+      {
+        "type": "BUY",
+        "symbol": "POD",
+        "name": "돌핀",
+        "comment": "완성 1시간봉 7/7점·RSI 66.9·거래량 1.66배"
       }
     ]
   },
@@ -29,5 +35,5 @@
     "analyzed": 2762
   },
   "stockUpdatedAt": "2026-12-29T12:15:23+09:00",
-  "coinUpdatedAt": "2026-12-29T06:05:00+09:00"
+  "coinUpdatedAt": "2026-12-29T12:41:33+09:00"
 }
